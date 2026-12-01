@@ -116,3 +116,22 @@ No final model accuracy, precision, recall, F1-score, or disease forecasting per
 The project has established reusable EDA, preprocessing, PCA, data QA and evaluation utilities with automated test coverage.
 
 The next stage is to connect these utilities to a confirmed dataset and verified model outputs. Final scientific conclusions and forecasting claims will be included only when supported by reproducible evidence.
+
+## 8. Notebook Execution Audit - 1 December 2026
+
+The existing notebook `notebooks/01_eda.ipynb` was inspected.
+
+### Observations
+
+1. The notebook contains a dataset file inventory cell.
+2. The local data directory returned no files during inspection.
+3. EDA utility imports completed successfully.
+4. The notebook does not yet contain completed dataset-specific analysis.
+5. No PCA figures or spectral visualizations were generated.
+6. The reports/figures directory is empty.
+
+### Conclusion
+
+The notebook structure and EDA utilities are available, but dataset-specific EDA cannot proceed until the actual dataset files are accessible.
+
+No synthetic or placeholder results are treated as scientific findings.

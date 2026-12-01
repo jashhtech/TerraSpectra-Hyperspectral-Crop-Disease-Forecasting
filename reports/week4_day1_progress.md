@@ -48,3 +48,13 @@ Command: python -m pytest -q
 
 Initial final-report consolidation completed.
 Dataset-specific results and final figures remain pending verification.
+
+## Additional Notebook Audit
+
+- Inspected `notebooks/01_eda.ipynb`.
+- Confirmed that EDA utility imports work.
+- Confirmed that no local dataset files were listed.
+- Confirmed that no dataset-specific plots or PCA outputs were generated.
+- Recorded the dataset availability blocker in the final report.
+
+Dataset-dependent work remains pending.
